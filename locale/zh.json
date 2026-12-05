@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "好感度",
+    "description": "查看她对不同私聊好友的好感度与此刻心情；可开关 QQ 提示词注入与角色微调。数据由 SurfCore 桥接写入。",
+    "detail": "docs/DETAIL.md"
+  }
+}

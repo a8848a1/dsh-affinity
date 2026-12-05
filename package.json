@@ -1,0 +1,54 @@
+{
+  "name": "dsh-affinity",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "DSH 插件：好感度 & 心情——查看她对不同私聊好友的好感、此刻心情（含生气），并开关提示词注入/角色微调。数据由 SurfCore 桥接写入。",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "affinity",
+    "mood",
+    "surfcore"
+  ],
+  "author": "a8848a1",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/a8848a1/dsh-affinity.git"
+  },
+  "homepage": "https://github.com/a8848a1/dsh-affinity",
+  "bugs": {
+    "url": "https://github.com/a8848a1/dsh-affinity/issues"
+  }
+}

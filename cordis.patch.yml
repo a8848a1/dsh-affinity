@@ -1,0 +1,10 @@
+# ============================================================================
+# dsh-affinity —— 好感度 & 心情（独立设置页）
+# ============================================================================
+# 数据由 SurfCore 桥接写入 ~/.dsh/surfcore/characters/<角色>/affinity.json；
+# 本插件提供独立的「好感度」设置页，读同一份数据，并可写 QQ config.json 的
+# socialV2.affinity 开关（重启 QQ 桥接后生效）。
+- insert:
+    - id: dsh-affinity
+      name: dsh-affinity
+      config: {}
